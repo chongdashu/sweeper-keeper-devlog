@@ -1,8 +1,8 @@
-# Courtyard Bloom devlog
+# Sweeper Keeper devlog
 
-How Courtyard Bloom, a cosy courtyard game in Unreal Engine 5.9, was made by prompting AI agents.
+How Sweeper Keeper (formerly Courtyard Bloom), a cosy courtyard game in Unreal Engine 5.9, was made by prompting AI agents.
 
-Read it at https://chongdashu.github.io/courtyard-bloom-devlog/
+Read it at https://chongdashu.github.io/sweeper-keeper-devlog/
 
 This repository holds only the published devlog pages and the pictures and videos they show. The game's source code is not here.
 
